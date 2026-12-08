@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Teach Lessons — Pizza &amp; Smoothies</title>
+  <style>
+    :root { color-scheme: light; --ink:#26352e; --muted:#627068; --cream:#fbf8f1; --line:#e3e7df; --card:#fff; --leaf:#47745d; --berry:#9e3d63; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--cream); color:var(--ink); font:17px/1.6 Georgia,"Iowan Old Style",serif; }
+    main { width:min(920px,calc(100% - 36px)); margin:48px auto 80px; }
+    .eyebrow { color:var(--leaf); font:700 12px/1.4 system-ui,sans-serif; letter-spacing:.12em; text-transform:uppercase; }
+    h1 { margin:10px 0; font-size:clamp(2.6rem,8vw,5rem); letter-spacing:-.045em; line-height:1.05; }
+    .intro { max-width:660px; color:var(--muted); font-size:1.18rem; }
+    .topics { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:20px; margin-top:34px; }
+    section { padding:24px; background:var(--card); border:1px solid var(--line); border-radius:18px; }
+    h2 { margin:0 0 4px; font-size:1.7rem; }
+    h3 { margin:22px 0 8px; font:700 .8rem system-ui,sans-serif; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+    ul { margin:0; padding-left:1.2rem; }
+    li { padding:5px 0; }
+    a { color:var(--leaf); text-underline-offset:3px; }
+    .pizza h2 { color:#b8402d; } .smoothie h2 { color:var(--berry); }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">A small library of practical lessons</p>
+    <h1>Teach Lessons</h1>
+    <p class="intro">Explore the pizza and smoothie lessons, with quick references for the details you’ll want to keep close.</p>
+    <div class="topics">
+      <section class="pizza">
+        <h2>Pizza</h2>
+        <h3>Lessons</h3>
+        <ul>
+          <li><a href="pizza/lessons/0001-dough-balls.html">Lesson 1: Dough you can trust</a></li>
+          <li><a href="pizza/lessons/0002-stretch-the-dough.html">Lesson 2: Stretch the dough</a></li>
+          <li><a href="pizza/lessons/0002a-thaw-a-frozen-dough-ball.html">Lesson 2A: Thaw a frozen dough ball</a></li>
+          <li><a href="pizza/lessons/0003-top-and-launch.html">Lesson 3: Top and launch</a></li>
+        </ul>
+        <h3>Quick references</h3>
+        <ul>
+          <li><a href="pizza/reference/first-dough.html">First Ooni dough</a></li>
+          <li><a href="pizza/reference/frozen-dough.html">Frozen dough</a></li>
+          <li><a href="pizza/reference/koda-12-cook.html">Koda 12 cook-day basics</a></li>
+          <li><a href="pizza/reference/yeast.html">Pizza yeast</a></li>
+        </ul>
+      </section>
+      <section class="smoothie">
+        <h2>Smoothies</h2>
+        <h3>Lessons</h3>
+        <ul>
+          <li><a href="smoothies/lessons/0001-build-a-berry-breakfast.html">Lesson 1: Build a berry breakfast</a></li>
+          <li><a href="smoothies/lessons/0002-the-texture-engine.html">Lesson 2: The texture engine</a></li>
+        </ul>
+        <h3>Quick references</h3>
+        <ul>
+          <li><a href="smoothies/reference/smoothie-blueprint.html">Smoothie blueprint</a></li>
+          <li><a href="smoothies/reference/texture-engine.html">Smoothie texture engine</a></li>
+        </ul>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
