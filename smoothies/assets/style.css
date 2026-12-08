@@ -1,0 +1,71 @@
+:root {
+  color-scheme: light;
+  --ink: #24332d;
+  --muted: #61716a;
+  --berry: #9e3d63;
+  --leaf: #47745d;
+  --cream: #fbf8f1;
+  --line: #e3e7df;
+  --card: #ffffff;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font: 17px/1.65 Georgia, "Iowan Old Style", serif;
+}
+main {
+  width: min(780px, calc(100% - 36px));
+  margin: 48px auto 80px;
+}
+.eyebrow {
+  color: var(--leaf);
+  font: 700 12px/1.4 system-ui, sans-serif;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+h1, h2, h3 { line-height: 1.18; }
+h1 { max-width: 650px; margin: 12px 0 14px; font-size: clamp(2.35rem, 6vw, 3.7rem); letter-spacing: -.035em; }
+h2 { margin-top: 38px; font-size: 1.65rem; }
+h3 { margin-top: 0; font-size: 1.2rem; }
+p { margin: 12px 0; }
+a { color: #315e49; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.dek { max-width: 630px; color: var(--muted); font-size: 1.18rem; }
+.card {
+  margin: 25px 0;
+  padding: 25px 28px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: 0 8px 24px rgba(31, 56, 43, .045);
+}
+.recipe { border-top: 5px solid var(--berry); }
+.recipe h2 { margin-top: 0; }
+.ingredients { padding-left: 1.25rem; }
+.ingredients li, ol li { padding: 3px 0; }
+.note {
+  margin: 20px 0;
+  padding: 15px 18px;
+  border-left: 4px solid var(--leaf);
+  background: #eef4ed;
+}
+.practice { background: #f4edf0; border-color: #ead9e0; }
+.science { border-left-color: #b87936; background: #fff4df; }
+.lab { border: 1px dashed #cba777; background: #fffdf8; }
+.small { color: var(--muted); font-size: .92rem; }
+.pill {
+  display: inline-block;
+  margin: 3px 5px 3px 0;
+  padding: 4px 10px;
+  border-radius: 99px;
+  background: #eef4ed;
+  color: #315e49;
+  font: 700 .78rem/1.5 system-ui, sans-serif;
+}
+@media print {
+  body { background: white; }
+  main { width: 100%; margin: 0; }
+  .card { box-shadow: none; break-inside: avoid; }
+}
