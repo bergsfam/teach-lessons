@@ -1,0 +1,39 @@
+<!doctype html><html lang="en"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Where is the harmony going?</title><style>body{margin:4vh auto;padding:0 5% 3em;max-width:740px;color:#153e40;background:#fffbf1;font:19px/1.52 Georgia,serif}h1{font-size:clamp(36px,6vw,52px);line-height:1.06;margin:.4em 0}h2{font-size:26px;margin:1em 0 .2em}p{margin:.5em 0 1em}small,button,summary,th,nav{font: bold 15px system-ui}small{letter-spacing:.1em}small,a,summary{color:#963f21}button{color:white;background:#145350;border:0;border-radius:6px;padding:12px;margin:3px}button,summary{cursor:pointer}table{border-collapse:collapse;width:100%;font-size:clamp(15px,3.8vw,19px)}td,th{border-bottom:1px solid #b8c5bc;padding:7px 3px;text-align:left}tr:nth-child(2),aside{background:#fce6cb}aside,details{padding:15px;margin:16px 0}details{border:1px solid #aec4bc}nav{margin-top:2em;border-top:1px solid;padding-top:1em}@media print{body{font-size:12pt;background:white;margin:0;padding:0}button{display:none}h1{font-size:26pt}h2{font-size:16pt}table{font-size:11pt}tr,aside,details{break-inside:avoid}}</style><body><small>03 / HEART OF MY HEART • 8 MINUTES</small><h1>Where is the harmony going?</h1><a href="https://www.dropbox.com/preview/2027/Polecat%201/Polecat%20Vol.%20I.pdf">Polecat I, p. 14 (PDF 16)</a> · bars 9–16, with a peek at 17
+<p>Picture the husband who sent you to sing. He’s grateful for a lifetime together. Sing bars 9–16 from memory. What makes him say “I love you” a second time? Pick a reason before you analyze the notes.</p>
+<h2>1 · Follow the bass, then the roots</h2>
+<p>These four snapshots take only the first beat of bars 9, 12, 16 and 17. The last chord lets you hear the payoff. Play the bass, then the roots. At which stop do they disagree?</p>
+<button onclick="play('bass')">Bass</button><button onclick="play('root')">Roots</button><button onclick="play('all')">Four voices</button><button onclick="stopSound()">Stop</button>
+<table><tr><th>Bar<th>9<th>12<th>16<th>17
+<tr><td>Tenor<td>E♭<td>D♮<td>D♭<td>C
+<tr><td>Lead<td>C<td>B♭<td>G<td>A♭
+<tr><td>Bari<td>A♮<td>A♭<td>B♭<td>E♭
+<tr><td>Bass<td>F<td>F<td>E♭<td>A♭</table>
+<p>Start with bar 12. Rearrange its four letters by skipping one letter each time. Which stack works, F–A–C–E or B–D–F–A? Put the flats back.</p>
+<details><summary>Check the stack and hear the inversion</summary><p><b>B♭–D–F–A♭</b> spells B♭7. F is its fifth. With F lowest, we call this second inversion, written B♭7/F. The bass repeats F across our first two snapshots while the root moves from F to B♭. Replay the buttons and hum B♭ over the second F.</p></details>
+<h2>2 · Hear a piece of the circle of fifths</h2>
+<aside><b>F7 → B♭7/F → E♭7 → A♭</b><br>Read the roots aloud. F → B♭ → E♭ → A♭.</aside>
+<p>Each root moves down a fifth, or up a fourth if that’s easier to sing. Count F, G, A, B♭. Now start on B♭ and count four letters again. This is one direction around the circle of fifths.</p>
+<p>In A♭ major, E♭7 is the dominant, the chord that points home. F7 points to B♭ and B♭7 points to E♭. These are <b>secondary dominants</b>. Listen for how each arrival immediately creates another expectation. The score fills the spaces between these snapshots with other chords.</p>
+<h2>3 · Sing the line hiding in the chords</h2>
+<p>Play the tenor first. Sing the four pitches on “ah,” then take over after the E♭ cue in the trio. Which notes are thirds? Which are sevenths?</p>
+<button onclick="play('tenor')">Tenor</button><button onclick="play('trio')">Cue + trio</button><button onclick="stopSound()">Stop</button>
+<p><i>Equal-tempered practice tones, evenly spaced. Use the original track for rhythm and phrasing.</i></p>
+<details><summary>Check your part</summary><p><b>E♭ → D → D♭ → C</b> descends by half steps. You sing <b>♭7 → 3 → ♭7 → 3</b>. The lead takes the opposite role on the first three chords. At bar 17 the lead lands on the root. Try hearing that A♭ beneath your C.</p></details>
+<h2>4 · Give the repetition a reason</h2>
+<p>Return to the <a href="https://www.dropbox.com/preview/2027/Polecat%201/Polecat%201%20-%20All/Heart%20of%20My%20Heart%20-%20All.mp3">quartet track</a>. Sing the actual bars 9–17. In bars 13–14, imagine thanking her for something specific. In 15–16, imagine she’s looked up and met your eyes.</p>
+<p>Try your familiar bloom and taper on the second “you.” Then try carrying a little more sound through it into bar 17. Ask the lead which version makes the next thought feel natural. Listen for whether the melody stays clear.</p>
+<aside><b>Bring back two observations.</b> Why does the repeated bass F feel different the second time? Where did you want to taper, and did the harmony agree?</aside>
+<p>Ask me about any chord you couldn’t hear. For the judging connection, read the paragraph on phrase destination in <a href="https://www.barbershop.org/contests/contests-judging">BHS • Musicality category</a>.</p>
+<nav><a href="0002-heart-of-my-heart.html">Lesson 2</a> · <a href="../reference/tenor-rehearsal-card.html">Tenor card</a></nav>
+<script>
+let ctx,bus;
+function stopSound(){if(bus)bus.disconnect()}
+async function play(mode){
+ctx??=new AudioContext();await ctx.resume();stopSound();bus=ctx.createGain();bus.connect(ctx.destination);
+const t=ctx.currentTime+.04;
+function note(n,s,d){let o=ctx.createOscillator(),g=ctx.createGain();o.type='triangle';o.frequency.value=440*2**((n-69)/12);o.connect(g).connect(bus);g.gain.setValueAtTime(0,s);g.gain.linearRampToValueAtTime(.095,s+.055);g.gain.setValueAtTime(.095,s+d-.09);g.gain.linearRampToValueAtTime(0,s+d);o.start(s);o.stop(s+d)}
+if(mode==='trio')note(63,t,.85);
+[[53,57,60,63],[53,56,58,62],[51,58,55,61],[44,51,56,60]].forEach((c,i)=>{
+let notes=({bass:[c[0]],root:[[53,46,51,44][i]],tenor:[c[3]],all:c,trio:c.slice(0,3)})[mode];
+notes.forEach(n=>note(n,t+(mode==='trio'?1.4:0)+i*1.7,1.64))})}
+</script></body></html>
